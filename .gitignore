@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Secret configuration files
+.env
+.streamlit/secrets.toml
+
+# Database files
+*.db
+*.sqlite3
+
+# Private uploads and local data
+uploads/
+data/raw/
+data/processed/
