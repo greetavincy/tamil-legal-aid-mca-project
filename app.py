@@ -1,3 +1,4 @@
+from classifier import classify_problem
 import streamlit as st
 
 # Page configuration
@@ -35,7 +36,12 @@ problem = st.text_area(
 # Submit button
 if st.button("Submit"):
     if problem.strip():
-        st.info("Your problem has been received. AI assistance will be added in the next development stage.")
+        category = classify_problem(problem)
+
+        st.success("Problem submitted successfully!")
+        st.write("### Identified Legal Category")
+        st.info(category)
+
     else:
         st.warning("Please enter your problem first.")
 
